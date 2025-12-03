@@ -1,0 +1,5 @@
+{
+  "name": "Visionary AI",
+  "description": "A powerful image analysis tool powered by Gemini 2.5. Upload images to identify objects, extract text, generate captions, or ask custom questions about visual content.",
+  "requestFramePermissions": []
+}
